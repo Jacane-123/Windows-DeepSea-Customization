@@ -22,7 +22,8 @@ Here you will find some stuff to customize windows: <br>
   - Sunshine Theme Wallpaper (Photo called "SpringShine" by JacaneU)
 
 ### How do i setup all this stuff? <br>
-You have 2 options
+You have 3 options
+  - there' s a WindowsDeepSea_Setup.exe file in this repository. Use it. (note: if you already have any of the programs, deselect it from the components page)
   - there' s an Instructions.md file in this repository. Read it.
   - watch the [setup guide video](https://youtube.com/@jacane_u) - coming soon (maybe)
 
