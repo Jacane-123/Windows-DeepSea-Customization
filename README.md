@@ -21,6 +21,9 @@ Here you will find some stuff to customize windows: <br>
   - Windows DeepSea default wallpaper (From Windows 7 Beta)
   - Sunshine Theme Wallpaper (Photo called "SpringShine" by JacaneU)
 
+  Installer:
+  - Windows DeepSea Installer (by JacaneU)
+
 ### How do i setup all this stuff? <br>
 You have 3 options
   - there' s a WindowsDeepSea_Setup.exe file in this repository. Use it. (note: if you already have any of the programs, deselect it from the components page)
@@ -30,6 +33,9 @@ You have 3 options
 ### About the TopBar
 It's a bar on top part of the desktop. It has many functionalities and it' s higly customizable! Inspired by the MacOS' s "menu bar" and by *[this](https://www.reddit.com/r/HelpMeFind/comments/1sfsl1k/i_need_help_to_know_where_this_top_bar_comes_from/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)*. <br>
 ik it sucks, but it' s my first rainmeter skin. Also, i haven't watched any tutorial or anything, i made this just by looking at the code of some other rainmeter skins. However i think i' ll update this in the future, so it' s gonna improve over time (maybe)
+
+### About the Installer
+This is the first installer I've ever created! Made with [nsis](https://nsis.sourceforge.io/Main_Page). The idea came from Internet Exploder and MinecraftScratch3.
 
 ### Credits <br>
 this is a little project by [Jacopo Bava (aka JacaneU)](https://linktr.ee/bavajacopo) <br>
