@@ -7,6 +7,8 @@ Windows DeepSea is a fanmade concept of a windows version inspired by: <br>
  - macOS X <sub>a little bit</sub>
  - some TV UIs from around 2010 <sub>(like OrsayOS or however *[this](https://www.youtube.com/watch?v=mHv-sonQu8I)* thing is called)</sub> <br>
 
+(take a look at the concept [here](https://www.deviantart.com/jacane123/art/Windows-Deepsea-Concept-V0-1-1347481568)! 
+
 ### What's in this repository? <br>
 Here you will find some stuff to customize windows: <br>
  Rainmeter Skins:
