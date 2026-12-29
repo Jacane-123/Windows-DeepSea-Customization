@@ -26,11 +26,16 @@ Here you will find some stuff to customize windows: <br>
   Installer:
   - Windows DeepSea Installer (by JacaneU)
 
+  for Linux:
+  - KDEplasma style (WIP, by JacaneU)
+
 ### How do i setup all this stuff? <br>
-You have 3 options
-  - there' s a WindowsDeepSea_Setup.exe file in this repository. Use it. (note: if you already have any of the programs, deselect it from the components page)
-  - there' s an Instructions.md file in this repository. Read it.
-  - watch the [setup guide video](https://youtube.com/@jacane_u) - coming soon (maybe)
+Choose one of the following (for Windows)
+  - use the WindowsDeepSea_Setup.exe file in this repository. (note: if you already have any of the programs, deselect it from the components page)
+  - follow the Instructions-windows.md file in this repository.
+    
+Choose one of the following (for Linux)
+  - follow the Instructions-linux.md file in this repository.
 
 ### About the TopBar
 It's a bar on top part of the desktop. It has many functionalities and it' s higly customizable! Inspired by the MacOS' s "menu bar" and by *[this](https://www.reddit.com/r/HelpMeFind/comments/1sfsl1k/i_need_help_to_know_where_this_top_bar_comes_from/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)*. <br>
@@ -39,8 +44,11 @@ ik it sucks, but it' s my first rainmeter skin. Also, i haven't watched any tuto
 ### About the Installer
 This is the first installer I've ever created! Made with [nsis](https://nsis.sourceforge.io/Main_Page). The idea came from Internet Exploder and MinecraftScratch3.
 
+### About the stuff for Linux
+I recently switched to Linux (Debian, KDE Plasma), so now I’m putting together a customization pack for it! Check out the [other README in the linux folder](Customizations/Linux-KdePlasma/).
+
 ### Credits <br>
-this is a little project by [Jacopo Bava (aka JacaneU)](https://linktr.ee/bavajacopo) <br>
+this is a little project by [Jacopo Bava (aka JacaneU)](https://jacaneu.neocities.org) <br>
 <sub>(As i already said Longhorn Sidebar by fediaFedia, Retrobar by Dremin and Openshell menu by Openshell, etc...)</sub>
 
 
