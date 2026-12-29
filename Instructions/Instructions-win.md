@@ -1,6 +1,8 @@
 ![##Windows DeepSea setup guide](Instructions_Images/Instructions_Banner.png)
 ## Introduction & Info
 ### Compatibility
+this is the guide for the Windows customization pack. For linux(kde), use the [linux customization pack guide](Instructions-kde.md).
+
 i' ve only tested all this stuff on Windows10 22H2 (to check your windows version press Win+r on your keyboard and write "winver"), but should work also in: <br>
 Topbar: <br>
 Win7, Win8, Win10, Win11 <br>
